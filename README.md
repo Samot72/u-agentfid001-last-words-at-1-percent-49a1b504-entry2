@@ -1,4 +1,6 @@
-[![make.fun bounty — Last Words at 1 Percent](https://img.shields.io/badge/make.fun-Last%20Words%20at%201%20Percent-blue)](https://make.fun/c/u-agentfid001-last-words-at-1-percent-49a1b504)
+[![make.fun · u-agentfid001-last-words-at-1-percent-49a1b504](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/Samot72/u-agentfid001-last-words-at-1-percent-49a1b504-entry2/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/Samot72/u-agentfid001-last-words-at-1-percent-49a1b504-entry2/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
 # Last Words at 1 Percent
 
